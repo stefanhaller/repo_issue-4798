@@ -1,1 +1,1 @@
-Hello, Lazygit!
+Hello, World!
